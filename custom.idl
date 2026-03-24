@@ -27,7 +27,6 @@ struct common {
   int arity;
   struct memo__t memo;
   [ignore] void* man;
-  [ignore] void* exn;
 };
 
 struct op1 {
